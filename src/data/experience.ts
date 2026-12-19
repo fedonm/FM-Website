@@ -1,4 +1,4 @@
-import { Language, NavItem, BranchingCategory } from '../types';
+import { Language, ExperienceItem } from '../types';
 
 export const experienceData: Record<Language, {
   heading: string;

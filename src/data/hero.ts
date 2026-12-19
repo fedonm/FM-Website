@@ -1,11 +1,9 @@
-import { Language, NavItem, BranchingCategory } from '../types';
-
 export const heroData = {
   el: {
     greeting: 'Φαίδων Μεσθανεύς',
-    subtitle: 'Χημικός',
-    tagline: 'Ο καλός καθηγητής δεν λύνει απλώς την άσκηση - διδάσκει στον μαθητή πώς να σκέφτεται.',
-    description: 'Με εξειδίκευση στη Ραδιοφαρμακευτική Χημεία (MSc 2024-2026) και πιστοποιημένη παιδαγωγική επάρκεια, συνδέω την αυστηρή εργαστηριακή έρευνα με τη σύγχρονη διδασκαλία, υποστηρίζοντας μαθητές και φοιτητές να κατανοήσουν τη βαθύτερη χημική λογική.',
+    subtitle: 'Χημικός, MSc',
+    tagline: 'Ο καλός καθηγητής δεν δίνει τη λύση — καλλιεργεί τη σκέψη.',
+    description: 'Υποψήφιος διδάκτορας στην Αναλυτική Χημεία (2026–σήμερα), με MSc στη Ραδιοφαρμακευτική Χημεία (2024–2026) και πιστοποιημένη παιδαγωγική επάρκεια. Συνδέω την αυστηρή εργαστηριακή έρευνα με τη σύγχρονη διδασκαλία, βοηθώντας μαθητές και φοιτητές να κατανοήσουν τη βαθύτερη χημική λογική.',
     primaryCta: 'Κλείσε μάθημα',
     secondaryCta: 'Εκπαίδευση & Έρευνα',
     cardTitle: 'Χημικός & Εργαστηριακή Έρευνα',
@@ -35,9 +33,9 @@ export const heroData = {
   },
   en: {
     greeting: 'Fedon Mesthanefs',
-    subtitle: 'Chemist',
+    subtitle: 'Chemist, MSc',
     tagline: 'A great tutor doesn\'t merely solve problems; they teach students how to think independently.',
-    description: 'Combining research expertise in Radiopharmaceutical Chemistry (MSc 2024-2026) with certified pedagogical training, I bridge rigorous wet-lab experimentation with structured mentoring to help students master chemical logic and excel academically.',
+    description: 'PhD candidate in Analytical Chemistry (2026–present), with an MSc in Radiopharmaceutical Chemistry (2024–2026) and certified pedagogical competence. I connect rigorous experimental research with contemporary teaching to build conceptual mastery in chemistry.',
     primaryCta: 'Book a Lesson',
     secondaryCta: 'Education & Research',
     cardTitle: 'Chemist & Laboratory Research',

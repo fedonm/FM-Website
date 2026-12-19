@@ -50,26 +50,26 @@ export const GallerySection: React.FC = () => {
   };
 
   return (
-    <section id="gallery" className="py-8 md:py-14 relative scroll-mt-20 sm:scroll-mt-24">
+    <section id="gallery" className="py-5 sm:py-10 md:py-12 lg:py-14 relative scroll-mt-20 sm:scroll-mt-24">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
-        <div className="max-w-2xl mb-8 md:mb-12">
-          <div className="flex items-center gap-2 text-xs font-mono tracking-widest text-teal-700 dark:text-teal-400 uppercase mb-2 font-medium">
+        <div className="max-w-2xl mb-4 sm:mb-7 md:mb-10 lg:mb-12">
+          <div className="flex items-center gap-2 text-xs font-mono tracking-widest text-teal-700 dark:text-teal-400 uppercase mb-1.5 sm:mb-2 font-medium">
             <span>05</span>
             <span>—</span>
             <span>{language === 'el' ? 'Οπτικό Αρχείο' : 'Visual Record'}</span>
           </div>
-          <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-normal text-stone-900 dark:text-stone-100 tracking-tight leading-tight">
+          <h2 className="font-serif text-2xl sm:text-4xl md:text-5xl font-normal text-stone-900 dark:text-stone-100 tracking-tight leading-tight">
             {data.heading}
           </h2>
-          <p className="mt-4 text-stone-600 dark:text-stone-400 text-base sm:text-lg leading-relaxed font-sans font-light">
+          <p className="mt-2 sm:mt-4 text-stone-600 dark:text-stone-400 text-sm sm:text-lg leading-snug sm:leading-relaxed font-sans font-light">
             {data.subheading}
           </p>
         </div>
 
         {/* Editorial Gallery Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-5 lg:gap-6">
           {data.items.map((item, idx) => (
             <motion.div
               key={item.id}
@@ -86,6 +86,8 @@ export const GallerySection: React.FC = () => {
                   <img 
                     src={item.imageSrc} 
                     alt={item.title} 
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                 ) : (
@@ -104,14 +106,14 @@ export const GallerySection: React.FC = () => {
               </div>
 
               {/* Caption Area */}
-              <div className="p-5 space-y-1.5">
-                <span className="text-[10px] uppercase font-mono tracking-wider text-teal-700 dark:text-teal-400 font-semibold block">
+              <div className="p-2.5 sm:p-4 lg:p-5 space-y-1 sm:space-y-1.5">
+                <span className="text-[9px] sm:text-[10px] uppercase font-mono tracking-wider text-teal-700 dark:text-teal-400 font-semibold block leading-tight">
                   {item.category}
                 </span>
-                <h3 className="font-serif text-lg font-medium text-stone-900 dark:text-stone-100 group-hover:text-teal-800 dark:group-hover:text-teal-300 transition-colors">
+                <h3 className="font-serif text-sm sm:text-lg font-medium text-stone-900 dark:text-stone-100 group-hover:text-teal-800 dark:group-hover:text-teal-300 transition-colors leading-snug">
                   {item.title}
                 </h3>
-                <p className="text-xs text-stone-500 dark:text-stone-400 line-clamp-2 font-sans leading-relaxed">
+                <p className="text-[11px] sm:text-xs text-stone-500 dark:text-stone-400 line-clamp-2 font-sans leading-snug sm:leading-relaxed">
                   {item.description}
                 </p>
               </div>

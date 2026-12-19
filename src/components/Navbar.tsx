@@ -110,8 +110,8 @@ export const Navbar: React.FC = () => {
             </span>
           </a>
 
-          {/* Desktop Navigation Links */}
-          <nav className="hidden lg:flex items-center gap-1 xl:gap-2">
+          {/* Desktop & Tablet Navigation Links */}
+          <nav className="hidden md:flex items-center gap-0.5 lg:gap-1 xl:gap-2">
             {navItems.slice(1).map((item) => {
               const isActive = activeSection === item.id;
               return (
@@ -119,7 +119,7 @@ export const Navbar: React.FC = () => {
                   key={item.id}
                   href={item.href}
                   onClick={(e) => handleNavClick(e, item.href)}
-                  className={`px-3 py-1.5 rounded-full text-xs xl:text-sm font-medium transition-all duration-200 relative ${
+                  className={`px-2 lg:px-3 py-1.5 rounded-full text-[11px] lg:text-xs xl:text-sm font-medium transition-all duration-200 relative whitespace-nowrap ${
                     isActive
                       ? 'text-teal-800 dark:text-teal-300 font-semibold'
                       : 'text-stone-600 dark:text-slate-300 hover:text-stone-900 dark:hover:text-white hover:bg-stone-200/50 dark:hover:bg-slate-800/50'
@@ -129,7 +129,7 @@ export const Navbar: React.FC = () => {
                   {isActive && (
                     <motion.span
                       layoutId="activeNavIndicator"
-                      className="absolute bottom-0 left-3 right-3 h-0.5 bg-teal-600 dark:bg-teal-400 rounded-full"
+                      className="absolute bottom-0 left-2 lg:left-3 right-2 lg:right-3 h-0.5 bg-teal-600 dark:bg-teal-400 rounded-full"
                       transition={{ type: 'spring', stiffness: 380, damping: 30 }}
                     />
                   )}
@@ -199,7 +199,7 @@ export const Navbar: React.FC = () => {
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="lg:hidden w-9 h-9 flex items-center justify-center rounded-full bg-stone-100 dark:bg-[#131f36] border border-stone-200/80 dark:border-slate-700/80 text-stone-700 dark:text-slate-200 hover:text-stone-900 dark:hover:text-white transition-colors"
+              className="md:hidden w-9 h-9 flex items-center justify-center rounded-full bg-stone-100 dark:bg-[#131f36] border border-stone-200/80 dark:border-slate-700/80 text-stone-700 dark:text-slate-200 hover:text-stone-900 dark:hover:text-white transition-colors"
               aria-expanded={mobileMenuOpen}
               aria-label="Open Navigation Menu"
               id="mobile-menu-toggle"
@@ -218,7 +218,7 @@ export const Navbar: React.FC = () => {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25, ease: 'easeInOut' }}
-            className="lg:hidden border-b border-stone-200 dark:border-slate-800 bg-[#fcfbf9]/98 dark:bg-[#0c1524]/98 backdrop-blur-xl px-4 pt-3 pb-6 shadow-lg overflow-hidden"
+            className="md:hidden border-b border-stone-200 dark:border-slate-800 bg-[#fcfbf9]/98 dark:bg-[#0c1524]/98 backdrop-blur-xl px-4 pt-3 pb-6 shadow-lg overflow-hidden"
             id="mobile-drawer"
           >
             <div className="flex flex-col space-y-1 max-w-md mx-auto">

@@ -1,4 +1,4 @@
-import { Language, NavItem, BranchingCategory } from '../types';
+import { Language, EducationItem } from '../types';
 
 export const educationData: Record<Language, {
   heading: string;
@@ -10,11 +10,20 @@ export const educationData: Record<Language, {
     subheading: 'Συνεχής επιστημονική κατάρτιση σε κορυφαία ακαδημαϊκά ιδρύματα.',
     items: [
       {
+        period: '2026-σήμερα',
+        degree: 'PhD: Αναλυτική Χημεία',
+        field: ' Μεταβολομική ανάλυση GLP1 αγωνιστών',
+        institution: 'Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης (Α.Π.Θ.)',
+        details: [
+          'Εφαρμογή προηγμένων τεχνικών LC-MS/MS & TIMS TOF.',
+          'Επεξεργασία και ανάλυση δεδομένων με MetaboScape, MassLynx, TargetLynx και MZmine.',
+        ],
+      },
+      {
         period: '2024-2026',
         degree: 'MSc: Σχεδιασμός & Ανάπτυξη Νέων Φαρμακευτικών Ενώσεων',
         field: 'Ειδίκευση: Ραδιοφαρμακευτική Χημεία',
         institution: 'Εθνικό και Καποδιστριακό Πανεπιστήμιο Αθηνών (Ε.Κ.Π.Α.)',
-        location: 'Αθήνα, Ελλάδα',
         details: [
           'Διπλωματική Εργασία: Ραδιοφαρμακευτική Χημεία (Σύνθεση και αξιολόγηση ραδιοεπισημασμένων μορίων).',
           'Εκτενής μελέτη φαρμακοχημείας, ορθολογικού σχεδιασμού φαρμάκων και μοριακής μοντελοποίησης.',
@@ -23,10 +32,9 @@ export const educationData: Record<Language, {
       },
       {
         period: '2024',
-        degree: 'Specialization: Drug Development & Product Management',
+        degree: 'Ειδίκευση: Drug Development & Product Management',
         field: 'Project Management Fundamentals & Φαρμακοκινητική',
         institution: 'UC San Diego / Microsoft / Novartis',
-        location: 'Διεθνές Πρόγραμμα',
         details: [
           'Ειδίκευση στη διαχείριση έργων (Project Management) στον φαρμακευτικό κλάδο.',
           'Εξειδίκευση στις αρχές Φαρμακοκινητικής και στα στάδια κλινικής ανάπτυξης φαρμάκων.',
@@ -37,7 +45,6 @@ export const educationData: Record<Language, {
         degree: 'BSc: Χημεία',
         field: 'Πτυχίο Χημείας',
         institution: 'Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης (Α.Π.Θ.)',
-        location: 'Θεσσαλονίκη, Ελλάδα',
         details: [
           'Εργαστηριακή έρευνα στο Εργαστήριο Ραδιοχημείας του Τμήματος Χημείας Α.Π.Θ.',
           'Πιστοποιητικό Παιδαγωγικής & Διδακτικής Επάρκειας (ΠΠΔΕ) με άριστη πρακτική εξάσκηση.',
@@ -60,7 +67,6 @@ export const educationData: Record<Language, {
         degree: 'Απολυτήριο Γενικού Λυκείου',
         field: 'Αποφοίτηση με Άριστα',
         institution: '15ο Γενικό Λύκειο Θεσσαλονίκης',
-        location: 'Θεσσαλονίκη, Ελλάδα',
         details: [
           'Άριστη επίδοση με έμφαση στις Θετικές Επιστήμες και τη Χημεία.',
         ],
@@ -71,6 +77,17 @@ export const educationData: Record<Language, {
     heading: 'Education & Academic Pathway',
     subheading: 'Continuous scientific pursuit and specialization across premier institutions.',
     items: [
+      {
+        period: '2026-today',
+        degree: 'PhD: Analytical Chemistry',
+        field: 'Metabolomic analysis of GLP1 agonists',
+        institution: 'Aristotle University of Thessaloniki (AUTh)',
+        location: 'Thessaloniki, Greece',
+        details: [
+          'Application of advanced LC-MS/MS & TIMS TOF instrumentation.',
+          'Data processing and analysis with MetaboScape, MassLynx, TargetLynx, and MZmine.',
+        ],
+      },
       {
         period: '2024-2026',
         degree: 'MSc: Drug Design and Development',
@@ -88,7 +105,6 @@ export const educationData: Record<Language, {
         degree: 'Specialization: Drug Development & Product Management',
         field: 'Project Management Fundamentals & Pharmacokinetics',
         institution: 'UC San Diego / Microsoft / Novartis',
-        location: 'International Specialization',
         details: [
           'Specialized coursework in pharmaceutical project management and lifecycle strategy.',
           'Rigorous training in Pharmacokinetics principles and translational drug discovery.',

@@ -1,4 +1,4 @@
-import { Language, NavItem, BranchingCategory } from '../types';
+import { Language, NavItem } from '../types';
 
 export const navigationData: Record<Language, NavItem[]> = {
   el: [

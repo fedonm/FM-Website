@@ -138,7 +138,7 @@ export const LightboxModal: React.FC<LightboxModalProps> = ({
           <button
             type="button"
             onClick={(e) => { e.stopPropagation(); onNext(); }}
-            className="absolute right-4 md:right-[340px] top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-stone-950/80 border border-stone-700 text-stone-300 hover:text-white flex items-center justify-center transition-colors cursor-pointer"
+            className="absolute right-4 md:right-[272px] lg:right-[340px] top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-stone-950/80 border border-stone-700 text-stone-300 hover:text-white flex items-center justify-center transition-colors cursor-pointer"
             aria-label="Next image"
           >
             <ChevronRight className="w-6 h-6" />
@@ -150,6 +150,7 @@ export const LightboxModal: React.FC<LightboxModalProps> = ({
               <img 
                 src={item.imageSrc} 
                 alt={item.title} 
+                decoding="async"
                 className="max-w-full max-h-[90vh] object-contain"
               />
             ) : (
@@ -158,7 +159,7 @@ export const LightboxModal: React.FC<LightboxModalProps> = ({
           </div>
 
           {/* Sidebar Info & Caption */}
-          <div className="w-full md:w-80 bg-stone-900 p-6 flex flex-col justify-between border-t md:border-t-0 md:border-l border-stone-800 text-stone-100 overflow-y-auto">
+          <div className="w-full md:w-64 lg:w-80 bg-stone-900 p-5 lg:p-6 flex flex-col justify-between border-t md:border-t-0 md:border-l border-stone-800 text-stone-100 overflow-y-auto">
             <div className="space-y-4">
               <div>
                 <span className="text-xs font-mono text-teal-400 uppercase tracking-wider font-semibold">

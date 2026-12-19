@@ -1,5 +1,7 @@
 import React from 'react';
-import { AppProvider } from './context/AppContext';
+import { MotionConfig } from 'motion/react';
+import { AppProvider, useApp } from './context/AppContext';
+import { ErrorBoundary } from './components/ErrorBoundary';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { OfferingsSection } from './components/OfferingsSection';
@@ -10,8 +12,10 @@ import { GallerySection } from './components/GallerySection';
 import { BookingSection } from './components/BookingSection';
 import { Footer } from './components/Footer';
 import { FloatingBackToTop } from './components/FloatingBackToTop';
+import { LiquidSpillOverlay } from './components/LiquidSpillOverlay';
 
 function MainLayout() {
+  const { spillState } = useApp();
   return (
     <div className="min-h-screen flex flex-col bg-[#fcfbf9] text-[#1a1917] dark:bg-[#0c1524] dark:text-[#f1f5f9] transition-colors duration-300 selection:bg-teal-600/20 selection:text-teal-900 dark:selection:bg-teal-400/25 dark:selection:text-teal-200 relative">
       {/* Tessellated Honeycomb Hexagon Grid */}
@@ -42,6 +46,8 @@ function MainLayout() {
         />
       </svg>
 
+      <LiquidSpillOverlay spill={spillState} />
+
       <Navbar />
       <main className="flex-1 relative z-10">
         <Hero />
@@ -60,9 +66,13 @@ function MainLayout() {
 
 export default function App() {
   return (
-    <AppProvider>
-      <MainLayout />
-    </AppProvider>
+    <ErrorBoundary>
+      <MotionConfig reducedMotion="user">
+        <AppProvider>
+          <MainLayout />
+        </AppProvider>
+      </MotionConfig>
+    </ErrorBoundary>
   );
 }
 

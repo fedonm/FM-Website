@@ -188,34 +188,34 @@ export const BookingSection: React.FC = () => {
   };
 
   return (
-    <section id="booking" className="py-8 md:py-14 relative scroll-mt-20 sm:scroll-mt-24">
+    <section id="booking" className="py-5 sm:py-10 md:py-12 lg:py-14 relative scroll-mt-20 sm:scroll-mt-24">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
-        <div className="max-w-2xl mb-8 md:mb-12">
-          <div className="flex items-center gap-2 text-xs font-mono tracking-widest text-teal-700 dark:text-teal-400 uppercase mb-2 font-medium">
+        <div className="max-w-2xl mb-4 sm:mb-7 md:mb-10 lg:mb-12">
+          <div className="flex items-center gap-2 text-xs font-mono tracking-widest text-teal-700 dark:text-teal-400 uppercase mb-1.5 sm:mb-2 font-medium">
             <span>06</span>
             <span>—</span>
             <span>{language === 'el' ? 'Προγραμματισμός' : 'Lesson Inquiry'}</span>
           </div>
-          <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-normal text-stone-900 dark:text-slate-100 tracking-tight leading-tight">
+          <h2 className="font-serif text-2xl sm:text-4xl md:text-5xl font-normal text-stone-900 dark:text-slate-100 tracking-tight leading-tight">
             {data.heading}
           </h2>
-          <p className="mt-4 text-stone-600 dark:text-slate-400 text-base sm:text-lg leading-relaxed font-sans font-light">
+          <p className="mt-2 sm:mt-4 text-stone-600 dark:text-slate-400 text-sm sm:text-lg leading-snug sm:leading-relaxed font-sans font-light">
             {data.description}
           </p>
         </div>
 
         {/* 2-Column Booking Box Layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-7 lg:gap-10 items-start">
           
           {/* Main Booking Form */}
-          <div className="lg:col-span-8 bg-white dark:bg-[#131f36] rounded-2xl border border-stone-200/90 dark:border-slate-800 p-6 sm:p-10 shadow-md">
+          <div className="lg:col-span-8 bg-white dark:bg-[#131f36] rounded-2xl border border-stone-200/90 dark:border-slate-800 p-4 sm:p-6 md:p-8 lg:p-10 shadow-md">
             
-            <form onSubmit={handleSubmit} className="space-y-6" noValidate>
+            <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-6" noValidate>
               
               {/* Row 1: Name & Email */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-5">
                 {/* Name */}
                 <div className="space-y-1.5">
                   <label htmlFor="booking-name" className="block text-xs font-mono uppercase tracking-wider text-stone-700 dark:text-slate-300 font-semibold">
@@ -282,7 +282,7 @@ export const BookingSection: React.FC = () => {
               </div>
 
               {/* Row 2: Phone & Academic Level */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-5">
                 {/* Phone */}
                 <div className="space-y-1.5">
                   <label htmlFor="booking-phone" className="block text-xs font-mono uppercase tracking-wider text-[#79716b] font-semibold">
@@ -325,7 +325,7 @@ export const BookingSection: React.FC = () => {
               </div>
 
               {/* Row 3: Lesson Language & Preferred Date/Time */}
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5 sm:gap-5">
                 {/* Lesson Language */}
                 <div className="space-y-1.5">
                   <label htmlFor="booking-lang" className="block text-xs font-mono uppercase tracking-wider text-stone-700 dark:text-slate-300 font-semibold">
@@ -532,72 +532,74 @@ export const BookingSection: React.FC = () => {
           <div className="lg:col-span-4 space-y-6">
             
             {/* Direct Contact Box */}
-            <div className="bg-stone-50 dark:bg-[#131f36]/70 rounded-2xl border border-stone-200/80 dark:border-slate-800 p-6 space-y-5 shadow-sm">
+            <div className="bg-stone-50 dark:bg-[#131f36]/70 rounded-2xl border border-stone-200/80 dark:border-slate-800 p-4 sm:p-6 space-y-3 sm:space-y-5 shadow-sm">
               <div>
                 <span className="text-[11px] uppercase tracking-wider font-mono text-stone-400 dark:text-slate-400 font-semibold block mb-1">
                   {language === 'el' ? 'Άμεση Επαφή' : 'Direct Inquiry'}
                 </span>
-                <h3 className="font-serif text-xl font-normal text-stone-900 dark:text-slate-100">
+                <h3 className="font-serif text-lg sm:text-xl font-normal text-stone-900 dark:text-slate-100">
                   {data.directContactTitle}
                 </h3>
               </div>
 
-              {/* Email Card */}
-              <div className="p-4 rounded-xl bg-white dark:bg-[#0f172a] border border-stone-200/80 dark:border-slate-700/70 space-y-1">
-                <span className="text-[11px] font-mono uppercase text-stone-400 dark:text-slate-400">Email</span>
-                <a
-                  href="mailto:mesthanefs@gmail.com"
-                  className="block text-sm font-mono font-semibold text-teal-700 dark:text-teal-400 hover:underline"
-                >
-                  mesthanefs@gmail.com
-                </a>
-              </div>
+              <div className="grid grid-cols-1 min-[380px]:grid-cols-2 lg:grid-cols-1 gap-2.5 sm:gap-4">
+                {/* Email Card */}
+                <div className="p-3 sm:p-4 rounded-xl bg-white dark:bg-[#0f172a] border border-stone-200/80 dark:border-slate-700/70 space-y-0.5 sm:space-y-1 min-w-0">
+                  <span className="text-[10px] sm:text-[11px] font-mono uppercase text-stone-400 dark:text-slate-400">Email</span>
+                  <a
+                    href="mailto:mesthanefs@gmail.com"
+                    className="block text-[11px] sm:text-sm font-mono font-semibold text-teal-700 dark:text-teal-400 hover:underline break-all sm:break-normal"
+                  >
+                    mesthanefs@gmail.com
+                  </a>
+                </div>
 
-              {/* Phone Card */}
-              <div className="p-4 rounded-xl bg-white dark:bg-[#0f172a] border border-stone-200/80 dark:border-slate-700/70 space-y-1">
-                <span className="text-[11px] font-mono uppercase text-stone-400 dark:text-slate-400">
-                  {language === 'el' ? 'Τηλέφωνο' : 'Phone'}
-                </span>
-                <a
-                  href="tel:6942664016"
-                  className="block text-sm font-mono font-semibold text-stone-800 dark:text-slate-200 hover:text-teal-600 dark:hover:text-teal-300 transition-colors"
-                >
-                  +30 694 266 4016
-                </a>
-              </div>
+                {/* Phone Card */}
+                <div className="p-3 sm:p-4 rounded-xl bg-white dark:bg-[#0f172a] border border-stone-200/80 dark:border-slate-700/70 space-y-0.5 sm:space-y-1 min-w-0">
+                  <span className="text-[10px] sm:text-[11px] font-mono uppercase text-stone-400 dark:text-slate-400">
+                    {language === 'el' ? 'Τηλέφωνο' : 'Phone'}
+                  </span>
+                  <a
+                    href="tel:6942664016"
+                    className="block text-xs sm:text-sm font-mono font-semibold text-stone-800 dark:text-slate-200 hover:text-teal-600 dark:hover:text-teal-300 transition-colors"
+                  >
+                    +30 694 266 4016
+                  </a>
+                </div>
 
-              {/* Location Card */}
-              <div className="p-4 rounded-xl bg-white dark:bg-[#0f172a] border border-stone-200/80 dark:border-slate-700/70 space-y-1">
-                <span className="text-[11px] font-mono uppercase text-stone-400 dark:text-slate-400">
-                  {language === 'el' ? 'Τοποθεσία' : 'Location'}
-                </span>
-                <p className="text-xs font-mono text-stone-700 dark:text-slate-200 font-semibold">
-                  {language === 'el' ? 'Κέντρο, Θεσσαλονίκη' : 'City Center, Thessaloniki, Greece'}
-                </p>
-                <p className="text-[11px] text-stone-500 dark:text-slate-400">
-                  {language === 'el' ? 'Δια ζώσης & Online μαθήματα' : 'In-person & Online tuition'}
-                </p>
-              </div>
+                {/* Location Card */}
+                <div className="p-3 sm:p-4 rounded-xl bg-white dark:bg-[#0f172a] border border-stone-200/80 dark:border-slate-700/70 space-y-0.5 sm:space-y-1 min-w-0">
+                  <span className="text-[10px] sm:text-[11px] font-mono uppercase text-stone-400 dark:text-slate-400">
+                    {language === 'el' ? 'Τοποθεσία' : 'Location'}
+                  </span>
+                  <p className="text-xs font-mono text-stone-700 dark:text-slate-200 font-semibold leading-snug">
+                    {language === 'el' ? 'Κέντρο, Θεσσαλονίκη' : 'City Center, Thessaloniki, Greece'}
+                  </p>
+                  <p className="text-[10px] sm:text-[11px] text-stone-500 dark:text-slate-400 leading-snug">
+                    {language === 'el' ? 'Δια ζώσης & Online μαθήματα' : 'In-person & Online tuition'}
+                  </p>
+                </div>
 
-              {/* LinkedIn Profile Card */}
-              <div className="p-4 rounded-xl bg-white dark:bg-[#0f172a] border border-stone-200/80 dark:border-slate-700/70 space-y-1">
-                <span className="text-[11px] font-mono uppercase text-stone-400 dark:text-slate-400 flex items-center gap-1.5">
-                  <Linkedin className="w-3.5 h-3.5 text-teal-600 dark:text-teal-400" />
-                  <span>LinkedIn</span>
-                </span>
-                <p className="font-mono text-xs font-semibold text-stone-800 dark:text-slate-200">
-                  Fedon Mesthanefs
-                </p>
-                <a
-                  href="https://www.linkedin.com/in/fedon-mesthanefs"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-xs font-mono text-teal-700 dark:text-teal-400 hover:underline flex items-center gap-1 mt-1 group"
-                  id="booking-linkedin-link"
-                >
-                  <span>{language === 'el' ? 'Προβολή Προφίλ' : 'View Profile'}</span>
-                  <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-                </a>
+                {/* LinkedIn Profile Card */}
+                <div className="p-3 sm:p-4 rounded-xl bg-white dark:bg-[#0f172a] border border-stone-200/80 dark:border-slate-700/70 space-y-0.5 sm:space-y-1 min-w-0">
+                  <span className="text-[10px] sm:text-[11px] font-mono uppercase text-stone-400 dark:text-slate-400 flex items-center gap-1.5">
+                    <Linkedin className="w-3.5 h-3.5 text-teal-600 dark:text-teal-400" />
+                    <span>LinkedIn</span>
+                  </span>
+                  <p className="font-mono text-xs font-semibold text-stone-800 dark:text-slate-200">
+                    Fedon Mesthanefs
+                  </p>
+                  <a
+                    href="https://www.linkedin.com/in/fedon-mesthanefs"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-xs font-mono text-teal-700 dark:text-teal-400 hover:underline flex items-center gap-1 mt-1 group"
+                    id="booking-linkedin-link"
+                  >
+                    <span>{language === 'el' ? 'Προβολή Προφίλ' : 'View Profile'}</span>
+                    <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                  </a>
+                </div>
               </div>
 
             </div>

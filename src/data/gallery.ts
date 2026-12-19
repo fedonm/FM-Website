@@ -1,4 +1,4 @@
-import { Language, NavItem, BranchingCategory } from '../types';
+import { Language, GalleryItem } from '../types';
 
 export const galleryData: Record<Language, {
   heading: string;
@@ -17,7 +17,7 @@ export const galleryData: Record<Language, {
         aspectRatio: 'aspect-square',
         colorScheme: 'from-slate-800 to-slate-900',
         tags: ['Προφίλ', 'Χημικός', 'Θεσσαλονίκη'],
-        imageSrc: '/01XHMEIAS_20230727_02370_1_1.JPG',
+        imageSrc: '/01XHMEIAS_20230727_02370_1_1.webp',
         placeholderType: 'portrait',
       },
       {
@@ -28,7 +28,7 @@ export const galleryData: Record<Language, {
         aspectRatio: 'aspect-4/3',
         colorScheme: 'from-teal-900 to-emerald-950',
         tags: ['Ραδιοχημεία', 'MSc ΕΚΠΑ', 'Ραδιοφαρμακευτική'],
-        imageSrc: '/20260401_124244.jpg',
+        imageSrc: '/20260401_124244.webp',
         placeholderType: 'radiochemistry',
       },
       {
@@ -39,7 +39,7 @@ export const galleryData: Record<Language, {
         aspectRatio: 'aspect-4/3',
         colorScheme: 'from-cyan-950 to-slate-900',
         tags: ['NMR', 'HPLC', 'ISO 17025'],
-        imageSrc: '/20251111_140508.jpg',
+        imageSrc: '/20251111_140508.webp',
         placeholderType: 'spectroscopy',
       },
       {
@@ -50,7 +50,7 @@ export const galleryData: Record<Language, {
         aspectRatio: 'aspect-4/3',
         colorScheme: 'from-stone-800 to-zinc-900',
         tags: ['ΠΠΔΕ', 'Ιδιαίτερα Μαθήματα', 'Online & Live'],
-        imageSrc: '/teaching2.jpg',
+        imageSrc: '/teaching2.webp',
         placeholderType: 'teaching',
       },
     ],
@@ -67,7 +67,7 @@ export const galleryData: Record<Language, {
         aspectRatio: 'aspect-square',
         colorScheme: 'from-slate-800 to-slate-900',
         tags: ['Profile', 'Chemist', 'Thessaloniki'],
-        imageSrc: '/01XHMEIAS_20230727_02370_1_1.JPG',
+        imageSrc: '/01XHMEIAS_20230727_02370_1_1.webp',
         placeholderType: 'portrait',
       },
       {
@@ -78,7 +78,7 @@ export const galleryData: Record<Language, {
         aspectRatio: 'aspect-4/3',
         colorScheme: 'from-teal-900 to-emerald-950',
         tags: ['Radiochemistry', 'MSc NKUA', 'Radiopharmaceuticals'],
-        imageSrc: '/20260401_124244.jpg',
+        imageSrc: '/20260401_124244.webp',
         placeholderType: 'radiochemistry',
       },
       {
@@ -89,7 +89,7 @@ export const galleryData: Record<Language, {
         aspectRatio: 'aspect-4/3',
         colorScheme: 'from-cyan-950 to-slate-900',
         tags: ['NMR', 'HPLC', 'ISO 17025'],
-        imageSrc: '/20251111_140508.jpg',
+        imageSrc: '/20251111_140508.webp',
         placeholderType: 'spectroscopy',
       },
       {
@@ -100,7 +100,7 @@ export const galleryData: Record<Language, {
         aspectRatio: 'aspect-4/3',
         colorScheme: 'from-stone-800 to-zinc-900',
         tags: ['Pedagogy', 'Tutoring', 'Online & Live'],
-        imageSrc: '/teaching2.jpg',
+        imageSrc: '/teaching2.webp',
         placeholderType: 'teaching',
       },
     ],

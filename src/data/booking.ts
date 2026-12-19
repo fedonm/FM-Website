@@ -1,5 +1,3 @@
-import { Language, NavItem, BranchingCategory } from '../types';
-
 export const bookingData = {
   el: {
     heading: 'Κλείσε μάθημα Χημείας',

@@ -89,6 +89,7 @@ export interface GalleryItem {
 export interface BookingFormData {
   name: string;
   email: string;
+  phone?: string;
   studentLevel: string;
   lessonLanguage: string;
   preferredDate: string;

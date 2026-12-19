@@ -1,6 +1,12 @@
 import React, { createContext, useContext, useEffect, useState } from 'react';
 import { Language, Theme } from '../types';
 
+export interface SpillState {
+  liquid: string;
+  smoke: string;
+  glow: string;
+}
+
 interface AppContextType {
   language: Language;
   setLanguage: (lang: Language) => void;
@@ -9,6 +15,8 @@ interface AppContextType {
   setTheme: (theme: Theme) => void;
   preselectedLevel: string | null;
   setPreselectedLevel: (level: string | null) => void;
+  spillState: SpillState | null;
+  setSpillState: (spill: SpillState | null) => void;
 }
 
 const AppContext = createContext<AppContextType | undefined>(undefined);
@@ -78,13 +86,14 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   }, [theme]);
 
   const [preselectedLevel, setPreselectedLevel] = useState<string | null>(null);
+  const [spillState, setSpillState] = useState<SpillState | null>(null);
 
   useEffect(() => {
     document.documentElement.setAttribute('lang', language);
   }, [language]);
 
   return (
-    <AppContext.Provider value={{ language, setLanguage, theme, toggleTheme, setTheme, preselectedLevel, setPreselectedLevel }}>
+    <AppContext.Provider value={{ language, setLanguage, theme, toggleTheme, setTheme, preselectedLevel, setPreselectedLevel, spillState, setSpillState }}>
       {children}
     </AppContext.Provider>
   );

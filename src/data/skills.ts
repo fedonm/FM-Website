@@ -1,4 +1,4 @@
-import { Language, NavItem, BranchingCategory } from '../types';
+import { Language, SkillCategory } from '../types';
 
 export const skillsData: Record<Language, {
   heading: string;
@@ -17,7 +17,7 @@ export const skillsData: Record<Language, {
           { name: 'NMR', description: 'Πυρηνικός Μαγνητικός Συντονισμός 1H/13C (διαλεύκανση μοριακής δομής)' },
           { name: 'IR Spectroscopy', description: 'Φασματοσκοπία Υπερύθρου / FT-IR (ταυτοποίηση χαρακτηριστικών ομάδων)' },
           { name: 'Radio-TLC', description: 'Ραδιοχρωματογραφία Λεπτής Στιβάδας (ραδιοχημικός έλεγχος καθαρότητας)' },
-          { name: 'ISO 17025 Protocols', description: 'Εργαστηριακός έλεγχος ποιότητας, διαπίστευση και επικύρωση μεθόδων' },
+          { name: 'LC-MS/MS & TIMS TOF', description: 'Υγρή χρωματογραφία συζευγμένη με φασματομετρία μάζας & φασματομετρία κινητικότητας ιόντων' },
         ],
       },
       {
@@ -26,6 +26,10 @@ export const skillsData: Record<Language, {
         skills: [
           { name: 'ChemDraw', description: 'Σχεδιασμός χημικών δομών, αντιδράσεων και μηχανισμών υψηλής ακρίβειας' },
           { name: 'Mestre (MestReNova)', description: 'Επεξεργασία, ανάλυση και ολοκλήρωση φασμάτων NMR' },
+          { name: 'MetaboScape', description: 'Επεξεργασία και ανάλυση δεδομένων LC-MS/MS & timsTOF' },
+          { name: 'MassLynx', description: 'Λήψη και επεξεργασία δεδομένων φασματομετρίας μάζας' },
+          { name: 'TargetLynx', description: 'Ποσοτική ανάλυση στοχευμένων ενώσεων σε δεδομένα LC-MS/MS' },
+          { name: 'MZmine', description: 'Ανοιχτού κώδικα επεξεργασία και ανάλυση φασματομετρικών δεδομένων LC-MS' },
         ],
       },
       {
@@ -61,7 +65,7 @@ export const skillsData: Record<Language, {
           { name: 'NMR', description: 'Nuclear Magnetic Resonance 1H/13C (molecular structure elucidation)' },
           { name: 'IR Spectroscopy', description: 'Infrared Spectroscopy / FT-IR (functional group identification)' },
           { name: 'Radio-TLC', description: 'Radio-Thin Layer Chromatography (radiochemical purity assessment)' },
-          { name: 'ISO 17025 Protocols', description: 'Quality assurance, accredited laboratory workflows & method verification' },
+          { name: 'LC-MS/MS & TIMS TOF', description: 'Liquid chromatography–tandem mass spectrometry & trapped ion mobility spectrometry' },
         ],
       },
       {
@@ -70,6 +74,10 @@ export const skillsData: Record<Language, {
         skills: [
           { name: 'ChemDraw', description: 'Professional chemical structure rendering and reaction scheme authoring' },
           { name: 'Mestre (MestReNova)', description: 'Advanced NMR spectral processing, multiplet analysis and peak integration' },
+          { name: 'MetaboScape', description: 'LC-MS/MS & timsTOF data processing and compound annotation' },
+          { name: 'MassLynx', description: 'Mass spectrometry data acquisition and processing' },
+          { name: 'TargetLynx', description: 'Targeted quantitative analysis for LC-MS/MS datasets' },
+          { name: 'MZmine', description: 'Open-source processing and analysis of LC-MS datasets' },
         ],
       },
       {
